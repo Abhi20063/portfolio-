@@ -1,0 +1,10 @@
+The village picture
+===================
+In Lovable the app loads the village picture from Lovable's own image hosting
+(see src/assets/town-art.webp.asset.json), so the picture itself is not part of the code.
+A copy is included here as town-art.webp so that you have it.
+
+To run the code outside Lovable, put town-art.webp in the public/ folder and point the
+picture address in src/assets/town-art.webp.asset.json ("url") to "/town-art.webp".
+
+Running the code: install Bun, then `bun install` and `bun run dev`.
